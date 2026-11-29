@@ -1,0 +1,18 @@
+# AI老犬老猫の相談室
+
+> シニアペットの段差・トイレ・食欲の悩みに、症状別に答える専門メディア。病気のサインは獣医受診を先に案内します。受診の目安ページ（/jushin/）には商品案内を置いていません。フードの選び方は /food/、ペットステップと滑り止めマットは /dans/ が受け皿です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://senior-pet.reiclam.com/
+- https://senior-pet.reiclam.com/check/
+- https://senior-pet.reiclam.com/dans/
+- https://senior-pet.reiclam.com/toilet/
+- https://senior-pet.reiclam.com/food/
+- https://senior-pet.reiclam.com/jushin/
+- https://senior-pet.reiclam.com/set/
+- https://senior-pet.reiclam.com/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

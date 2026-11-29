@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>シニア度チェック｜環境見直しの優先順位を出す｜AI老犬老猫の相談室</title><meta name="description" content="愛犬・愛猫の様子から、環境づくりの優先順位を表示します。個人情報なし・ブラウザ内処理のみ。"><link rel="canonical" href="https://senior-pet.reiclam.com/check/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI老犬老猫の相談室"><meta property="og:title" content="シニア度チェック｜環境見直しの優先順位を出す｜AI老犬老猫の相談室"><meta property="og:description" content="愛犬・愛猫の様子から、環境づくりの優先順位を表示します。個人情報なし・ブラウザ内処理のみ。"><meta property="og:url" content="https://senior-pet.reiclam.com/check/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI老犬老猫の相談室", "url": "https://senior-pet.reiclam.com/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX',{anonymize_ip:true});
+function helped(a,e){try{gtag('event','helped_action',Object.assign({site:'senior-pet',action_type:a},e||{}));gtag('event',a,Object.assign({site:'senior-pet'},e||{}))}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../">AI老犬老猫の相談室</a><nav><a href="../check/">シニア度チェック</a><a href="../dans/">段差・滑る床対策</a><a href="../toilet/">トイレの悩み</a><a href="../food/">フードの選び方</a><a href="../jushin/">受診の目安</a><a href="../set/">予算別セット</a><a href="../about/">運営者</a></nav></header><main>
+<h1>シニア度チェック（無料・2分）</h1>
+<div class="card"><label>ペットの種類と年齢帯</label><select id="a"><option value="0">犬・7歳未満／猫・10歳未満</option><option value="1">犬・7〜10歳／猫・10〜13歳</option><option value="2">犬・11歳以上／猫・14歳以上</option></select>
+<label>段差の上り下りをためらう・滑る</label><select id="b"><option value="0">ない</option><option value="1">時々ある</option><option value="2">よくある</option></select>
+<label>トイレの失敗が増えた</label><select id="c"><option value="0">ない</option><option value="1">増えた</option></select>
+<label>食欲・元気の低下が続いている</label><select id="d"><option value="0">ない</option><option value="1">ある（受診が先です）</option></select>
+<p><button class="btn2" onclick="run()">結果を見る</button></p><div id="out"></div></div>
+<script>function run(){var t='';if(d.value==1)t+='最初に：食欲・元気の低下が続く場合は、環境づくりより先に動物病院を受診してください。急ぎ度の目安は<a href="../jushin/">受診の目安</a>へ。<br>';if(b.value>0)t+='段差・床：ペットステップ／スロープと、滑り止めシートの敷設が優先です。<br>';if(c.value==1)t+='トイレ：数を増やす・入口の低いトイレへの交換を検討してください。<br>';if(t=='')t='今は大きな見直し項目はありません。半年ごとのチェックをおすすめします。';out.innerHTML='<div class=note>'+t+'</div>';helped('check_completed',{});}</script>
+</main><footer><p><strong>AI老犬老猫の相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。</p><p><a href="../about/">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。チェック機能では名前・メールアドレス・住所を取得しません（ブラウザ内処理のみ）。</p></footer></body></html>
