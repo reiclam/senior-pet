@@ -1,3 +1,26 @@
 User-agent: *
 Allow: /
+
+# AIクローラー（検索・回答エンジン）のクロールを明示的に許可します
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://senior-pet.reiclam.com/sitemap.xml
