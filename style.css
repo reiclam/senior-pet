@@ -23,3 +23,5 @@ header{position:sticky;top:0;z-index:20;background:#fffdf9;border-bottom:2px sol
 .shop-body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
 .shop-body .btn2{margin-top:auto}
 .shop-price{margin:6px 0 12px}
+.plink{display:inline-flex;align-items:center;gap:7px;vertical-align:middle}
+.plink img{width:42px;height:42px;object-fit:cover;border-radius:6px;flex:none;border:1px solid #eee6dc}
